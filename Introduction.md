@@ -21,9 +21,3 @@ To get started,run the following commands. This will create a new project direct
 $ go install github.com/go-niom/niom@latest  
 $ niom new project-name 
 ```
-
-
-
-
-
-
