@@ -4,9 +4,11 @@ In this set of articles, you'll learn the **core fundamentals** of Niom. To get 
 
 ### Prerequisites
 
-Please make sure that [Golang](https://go.dev) is installed on your operating system and go bin set in the system path.
+Please make sure that [Golang](https://go.dev) is installed on your operating system and `Go bin path` is in the system path.
 
-You can check using following command:
+* [Go Installations steps](https://go.dev/doc/install)
+
+You can check using the following command:
 ```bash
 #To verify go installation
 $ go version #output go version go1.19 darwin/amd64
@@ -15,13 +17,13 @@ $ go version #output go version go1.19 darwin/amd64
 
 ### Setup
 
-Installing and creating new project with the [Niom](/cli/overview) is quite straight forward with the following commands in your PC terminal:
+Installing and creating a new project with the [Niom](/cli/overview) is quite straight forward with the following commands in your PC terminal:
 
 ```base
 $ go install github.com/go-niom/niom@latest  
 $ niom new project-name 
 ```
-With above `niom new` command directory with the `project-name` will be created and required go modules will installed be automatically. Project directory will be populated with scaffolds to manage and run the application and the core server files will be in the `/src` directory.
+With the above `niom new` command directory with the `project-name` will be created and required go modules will installed be automatically. The project directory will be populated with scaffolds to manage and run the application and the core server files will be in the `/src` directory.
 
 ### Folder structure
 
@@ -72,7 +74,7 @@ project-name/
 
 ### Platform
 
-As NIOM is developed upon golang it is platform independent framework. Platform independence makes it install and developed application on any platform (Linux/Mac/Wins) OS
+As NIOM is developed upon golang it is platform independent framework. Platform independence makes it install and developed applications on any platform (Linux/Mac/Wins) OS
 
 ### Running the application
 
@@ -82,7 +84,7 @@ Once the installation process is complete, you can run the following command at 
 $ niom start
 ```
 
-This command starts the app with the HTTP server listening on the port defined in the `.env` file. Once the application is running, open your browser and navigate to `http://localhost:3000/`. You should see the `Hello World!` message.
+This command starts the app with the HTTP server listening on the port defined in the `.env` file. Once the application is running, open your browser and navigate to `http://localhost:7000/`. You should see the `Hello World!` message.
 
 To watch for changes in your files, you can run the following command to start the application:
 
