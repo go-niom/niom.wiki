@@ -1,4 +1,4 @@
-### First steps
+### First step
 
 In this set of articles, you'll learn the **core fundamentals** of Niom. To get familiar with the essential building blocks of Niom applications, we'll build a basic CRUD application with features that cover a lot of ground at an introductory level.
 
