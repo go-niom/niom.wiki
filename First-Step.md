@@ -17,13 +17,13 @@ $ go version #output go version go1.19 darwin/amd64
 
 ### Setup
 
-Installing and creating a new project with the [Niom](/cli/overview) is quite straight forward with the following commands in your PC terminal:
+Installing and creating a new project with the [Niom](/cli/overview) is quite straightforward with the following commands in your PC terminal:
 
 ```base
 $ go install github.com/go-niom/niom@latest  
 $ niom new project-name 
 ```
-With the above `niom new` command directory with the `project-name` will be created and required go modules will installed be automatically. The project directory will be populated with scaffolds to manage and run the application and the core server files will be in the `/src` directory.
+With the above `niom new` command directory with the `project-name` will be created and required go modules will be installed automatically. The project directory will be populated with scaffolds to manage and run the application and the core server files will be in the `/src` directory.
 
 ### Folder structure
 
@@ -74,7 +74,7 @@ project-name/
 
 ### Platform
 
-As NIOM is developed upon golang it is platform independent framework. Platform independence makes it install and developed applications on any platform (Linux/Mac/Wins) OS
+As NIOM is developed upon Golang it is platform independent framework. Platform independence makes it install and developed applications on any platform (Linux/Mac/Wins) OS
 
 ### Running the application
 
