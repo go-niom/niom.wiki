@@ -22,7 +22,7 @@ Before you submit your Pull Request (PR) consider the following guidelines:
 1. Search [GitHub Pull Requests][gh_prs] for an open or closed PR
    that relates to your submission. You don't want to duplicate effort.
 1. Fork this repository.
-   - https://github.com/lmas3009/cleandocs-template
+   - https://github.com/go-niom/niom
 
 1. Make your changes in a new git branch:
 
